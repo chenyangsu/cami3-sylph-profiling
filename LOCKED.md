@@ -197,3 +197,17 @@ path sylph records inside them.
     273dcc4cd1325d37a4a1b51aab2d0272 scripts/sylph_to_cami_ncbi.py
     9e6137a849b7f406ef8e85765870dedc scripts/test_check_profile.py
     d47aa1419325c84b1050deb614c09504 scripts/trace_viral_fp.py
+
+---
+
+# Addendum 3, 27 Dec 2026: checksums of the scripts in this repository
+
+Three checksums in the list above are older than the scripts that produced the submission. `sketch_samples.sh`
+and `run_all.sh` were changed on the evening of 24 December, before the first challenge sample was sketched, so
+that they read the challenge's plain `.fq.gz` files as well as the toy set's `.tar.gz` archives. The recorded
+checksum of `run_stage1.sh` had not been refreshed after its last edit that day. The other 13 match. No sylph
+setting or database differs from what is described above.
+
+    2b6848d450060947f88ded5db75b2cee scripts/run_all.sh
+    76f644b2424c591d04c20b2759e17539 scripts/run_stage1.sh
+    63a0c46535120d38ba3dc438984ce083 scripts/sketch_samples.sh

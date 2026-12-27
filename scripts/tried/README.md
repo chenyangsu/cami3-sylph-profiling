@@ -20,12 +20,11 @@ tuning samples (0 1 2 7 3 5 4 8 6 19); the numbers are in `../../PHASE3_REPORT.m
 - `sylph_to_cami_gtdb.py`, `check_profile.py` — the GTDB-based profile format, dropped when the challenge
   turned out to want the NCBI-based one.
 - `pilot_compare.py` — the phase 1 pilot comparison.
-- `phage_plasmid_rules/filter_viral_rows.py` — three rules for the one short sample where phage P1 reaches
-  83.5% of the profile: keep only the highest-ANI row per viral species, drop rows with more reassigned than
-  retained k-mers, or both. Measured against a bar fixed beforehand on the ten tuning samples. The first
-  cannot be tested (no toy viral species has two rows), the second is worse (species L1 0.4169 to 0.4263,
-  better in 2 of 10 samples, F1 0.8013 to 0.7753, and 82% of the dropped rows were true viruses), the third
-  is identical to the second. None passed, so the locked method stands.
-- `long_short_match/match_long_to_short.py` — a check rather than a fix: pairs each long-read profile with
-  its nearest short-read profile by Bray-Curtis. All 36 pick their own sample number, which is how the two
-  submissions were checked against each other.
+- `phage_plasmid_rules/filter_viral_rows.py` — three rules for a viral species that is reported from several
+  genome rows: keep only the highest-ANI row, drop rows with more reassigned than retained k-mers, or both.
+  Measured on the ten tuning samples against a bar fixed beforehand. The first cannot be tested there (no toy
+  viral species has two rows), the second is worse (species L1 0.4169 to 0.4263, better in 2 of 10 samples,
+  F1 0.8013 to 0.7753, and 82% of the dropped rows were true viruses), the third gives the same result as the
+  second. None passed, so none is used.
+- `long_short_match/match_long_to_short.py` — a check, not a fix: finds the nearest short-read profile to each
+  long-read profile by Bray-Curtis at species level. It needs a sample-to-subject table, which is not included.
