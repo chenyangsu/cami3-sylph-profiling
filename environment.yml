@@ -1,0 +1,3 @@
+name: cami3-sylph
+channels: [conda-forge, bioconda]
+dependencies: [python=3.12, sylph=1.1.0, sylph-tax=1.9.2, seqtk=1.5, pigz=2.8]

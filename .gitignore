@@ -1,0 +1,8 @@
+tools/
+db/
+data/
+results/
+links/
+__pycache__/
+*.pyc
+.DS_Store
