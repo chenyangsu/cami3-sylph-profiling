@@ -211,3 +211,9 @@ setting or database differs from what is described above.
     2b6848d450060947f88ded5db75b2cee scripts/run_all.sh
     76f644b2424c591d04c20b2759e17539 scripts/run_stage1.sh
     63a0c46535120d38ba3dc438984ce083 scripts/sketch_samples.sh
+
+30 Dec 2026: `fetch_refseq_viral.sh` read free disk space with `df -g`, which only macOS has, so on Linux it
+stopped before downloading anything. It now uses `df -Pk`, and its free-space floor is 20 GB instead of 60. The
+list of genomes it fetches and the files it writes are unchanged.
+
+    13d6a9b25075dcc20ae57d6a0639288b scripts/fetch_refseq_viral.sh

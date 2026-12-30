@@ -53,7 +53,8 @@ scripts/build_databases.sh cami_signed_urls.txt
 signed URL per line from the challenge's reference-database page; only CAMI's `assembly_summary.txt` comes
 from it, and participants get their own links.
 
-`build_databases.sh` checks the md5 of every downloaded file and stops on a mismatch. It needs about 45 GB of
+`build_databases.sh` checks the md5 of the prebuilt databases, the GTDB metadata and the human genome, and stops
+on a mismatch. It needs about 45 GB of
 free disk and roughly an hour on a 100 Mbit line.
 
 ## Run
